@@ -1,0 +1,1 @@
+In deze wiki is te vinden hoe ik te werk ben gegaan deze opdracht. 
