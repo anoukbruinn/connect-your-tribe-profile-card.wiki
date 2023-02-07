@@ -11,3 +11,11 @@ Om te beginnen met dit project heb ik een programma geïnstalleerd. Dit programm
 <img width="500" alt="Scherm­afbeelding 2023-02-07 om 14 19 48" src="https://user-images.githubusercontent.com/112856687/217257603-f1f77188-c8f4-47d6-9bd0-0b95967db144.png">
 <br>
 Hierboven is te zien welk programma het is: de 18.14.LTS versie. 
+
+## Ontwerpen📝
+
+## Bouwen🛠
+
+## Integreren🦋
+
+## Testen💃🏽
