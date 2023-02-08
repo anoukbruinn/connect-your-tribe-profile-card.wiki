@@ -18,6 +18,15 @@ Nadat ik dit heb gedownload heb ik de code geopend in GitHub desktop.
 
 <img width="500" alt="Scherm­afbeelding 2023-02-07 om 15 04 42" src="https://user-images.githubusercontent.com/112856687/217267186-3d7e791f-ed68-4f43-ae23-1b08c23b777c.png">
 
+Nadat ik deze stappen heb doorlopen ben ik begonnen met Node. Na een aantal stappen ben ik via terminal -> New terminal -> npm Install -> npm start. Nu komt er deze link te staan [http://localhost:8000](http://localhost:8000) 
+
+Daarvan is dit uiteindelijk het resultaat.
+
+
+<img width="960" alt="Scherm­afbeelding 2023-02-08 om 10 34 51" src="https://user-images.githubusercontent.com/112856687/217492011-63f55b31-b09a-4ac5-9ed0-d11b03049ddd.png">
+
+
+
 
 ## Ontwerpen📝
 
