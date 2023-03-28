@@ -3,3 +3,4 @@
 * [Gehele wiki](https://github.com/anoukbruinn/connect-your-tribe-profile-card/wiki/De-wiki-van-Anouk!%F0%9F%A6%8B)
 * [Integreren](https://github.com/anoukbruinn/connect-your-tribe-profile-card/wiki/Integreren-%F0%9F%A6%8B)
 * [Ontwerpen](https://github.com/anoukbruinn/connect-your-tribe-profile-card/wiki/Ontwerpen%F0%9F%93%9D)
+* [Testen](https://github.com/anoukbruinn/connect-your-tribe-profile-card/wiki/Testen%F0%9F%92%83%F0%9F%8F%BD)
