@@ -1,1 +1,1 @@
-welkom bij mijn wiki
+[Analyseren](https://github.com/anoukbruinn/connect-your-tribe-profile-card/wiki/Analyseren%F0%9F%91%80)
