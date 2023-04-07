@@ -1,1 +1,1 @@
--
+Ik heb bedacht om een mugshot te maken. Een schets heb ik niet echt gemaakt, omdat ik eigenlijk gelijk wist hoe het eruit moest zien en dus gelijk ben gaan bouwen. 
