@@ -18,3 +18,4 @@ Daarvan is dit uiteindelijk het resultaat.
 
 
 <img width="960" alt="Scherm­afbeelding 2023-02-08 om 10 34 51" src="https://user-images.githubusercontent.com/112856687/217492011-63f55b31-b09a-4ac5-9ed0-d11b03049ddd.png">
+
